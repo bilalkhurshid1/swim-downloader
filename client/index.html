@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>swim</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>swim</h1>
+      <div id="device-status" class="status disconnected">
+        <span class="status-dot"></span>
+        <span class="status-text">x20 not connected</span>
+      </div>
+    </header>
+
+    <section id="download-section">
+      <h2>Download Audio</h2>
+      <div class="input-row">
+        <input type="text" id="url-input" placeholder="Paste a URL (YouTube, SoundCloud, …)" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+        <button id="download-btn" class="btn primary">Download</button>
+      </div>
+      <div id="queue-panel"></div>
+    </section>
+
+    <section id="files-section">
+      <h2>Files on Device</h2>
+      <div id="files-list"></div>
+      <p id="files-empty" class="hint" style="display:none">No audio files on device.</p>
+      <p id="files-disconnected" class="hint" style="display:none">Connect the x20 to see files.</p>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

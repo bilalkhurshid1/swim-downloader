@@ -1,0 +1,14 @@
+{
+  "name": "swim",
+  "version": "1.0.0",
+  "description": "Audio download manager for x20 bone conduction headphone",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  }
+}
